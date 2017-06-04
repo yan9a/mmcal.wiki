@@ -4,7 +4,7 @@
 
 မြန်မာ နှစ်သစ်တနှစ်၏ သင်္ကြန် ကျချိန်၊ တက်ချိန် နှင့် သင်္ကြန်ရက် များအား အင်္ဂလိပ် ရက်စွဲ ဖြင့်ပြပေးသော သင်္ကြန်တွက်စက်ကို အောက်ပါလင့်ခ်တွင် တွေ့နိုင်သည်။
 
-[[https://6885131898aff4b870269af7dd32976d97cca04b.googledrive.com/host/0B7WW8_JrpDFXTHRHbUJkV0FBdFU/Thingyan.htm|Thingyan Calculator]]
+[[https://yan9a.github.io/mcal/Thingyan.htm|Thingyan Calculator]]
 
 ==== နဂါးခေါင်းလှည့် ====
 
@@ -59,4 +59,4 @@
 မိမိမွေးသည့်ရက်၏ မဟာဘုတ်ကို တွက်လိုပါက အောက်ပါလင့်ခ်တွင် တွက်နိုင်သည်။
 
 
-[[https://googledrive.com/host/0B7WW8_JrpDFXTHRHbUJkV0FBdFU/mbote.htm|မဟာဘုတ် တွက်ရန်]]
+[[https://yan9a.github.io/mcal/mbote.htm|မဟာဘုတ် တွက်ရန်]]
