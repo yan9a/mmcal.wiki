@@ -22,10 +22,10 @@
 ==== မြန်မာရက်စွဲထည့်သွင်းလိုပါက ====
 
 မြန်မာရက်စွဲကို သင့် ဝက်ဘ်ဆိုက် သို့မဟုတ် ဘလော့ တွင် ထည့်လိုပါက အောက်ပါ HTML/JavaScript ကုဒ်များကို သုံးနိုင်သည်။
-<code>
+<pre>
 <a lang='my-z1' id='mcalr' href='https://yan9a.github.io/mcal/'>Myanmar Calendar</a>
 <script src='https://yan9a.github.io/mcal/mcalrs.js'></script>
-</code>
+</pre>
 
 အခြားဘာသာစကား သို့မဟုတ် အခြားဖောင့်ဖြင့် ရလိုပါက အထက်ပါကုဒ်ရှိ lang='my-z1' နေရာတွင် my-z1 အစားအောက်ပါတို့မှ တစ်ခုခု ပြောင်း၍ သတ်မှတ်နိုင်ပါသည်။ 
 
